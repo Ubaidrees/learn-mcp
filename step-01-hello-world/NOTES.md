@@ -1,4 +1,4 @@
-Live /mcp URL: https://learn-mcp-step-01.mubaid4341.workers.dev/mcp
+Live /mcp URL: https://learn-mcp-step-01.ubaidrees.workers.dev/mcp
 
 # Step 01: Hello World - Notes
 
@@ -6,7 +6,7 @@ Name: Muhammad Ubaid Idrees
 GitHub: Ubaidrees
 Fork: https://github.com/Ubaidrees/learn-mcp
 Worker: learn-mcp-step-01
-Live URL: https://learn-mcp-step-01.mubaid4341.workers.dev
+Live URL: https://learn-mcp-step-01.ubaidrees.workers.dev
 Deployed: 30 November 2026
 
 ## What was built
