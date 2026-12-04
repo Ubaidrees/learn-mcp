@@ -67,7 +67,12 @@ inputs and failures.
   get_note returned its clean not-found error. That delay is a property
   of KV, not a bug in the tools.
 
-## Still to add
+## Screenshots
 
-- claude.png and chatgpt.png screenshots of the notes tools running in
-  Claude and in ChatGPT, saved in this folder.
+- claude.png: Claude creating a note on this server on 4 December 2026
+  and listing it back with its id (3e5bc94f, "Claude test"). The note was
+  verified directly against the live server afterwards.
+- chatgpt.png: ChatGPT creating its own note the same day (d34fa485,
+  "ChatGPT test") and listing both notes, including the one Claude made.
+  Both clients read and write the same KV store, which is the shared
+  state working as designed.
