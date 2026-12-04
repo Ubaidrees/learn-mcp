@@ -64,7 +64,12 @@ request.
 - Live tests on the deployed URL: tools/list, greet and get_time all
   verified working over the public /mcp URL on 30 November 2026.
 
-## Still to add
+## Screenshots
 
-- claude.png and chatgpt.png screenshots of the model calling greet in
-  Claude and in ChatGPT, saved in this folder.
+- claude.png: Claude calling the greet tool on this server on
+  4 December 2026, showing "Used learn-mcp-step-01: Greet someone" and
+  the server's exact reply.
+- chatgpt.png: ChatGPT calling the greet tool the same day, showing
+  "Greeted Ubaid via discovered tool". ChatGPT worded its final greeting
+  in its own style rather than repeating the server's sentence word for
+  word; the tool-call line is the proof the server was used.
