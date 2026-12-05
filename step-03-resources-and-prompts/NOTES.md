@@ -57,8 +57,17 @@ blocks: resources and a prompt. The four notes tools are unchanged.
   full text of the Claude test note; prompts/list returned
   summarize_notes and prompts/get returned its instruction message.
 
-## Still to add
+## Screenshots
 
-- Screenshots: the note resource attached in Claude, and the
-  summarize_notes prompt run in Claude and shown in ChatGPT (tools
-  only there), saved in this folder.
+- claude.png: the summarize_notes prompt run in Claude on
+  5 December 2026. Claude read both saved notes through the tools and
+  summarized them in a table grouped by customer, honestly reporting
+  that both are tool tests and that no follow-ups are open.
+- claude-resource.png: a note resource attached directly in Claude
+  (the ChatGPT test note, attached from the connector's Files list)
+  and summarized in one paragraph with no tool call at all, which is
+  exactly the difference between a resource and a tool.
+- chatgpt.png: ChatGPT listing both notes through the tools on this
+  server, with their real ids. ChatGPT does not offer the prompt or
+  resource attach for custom servers, so only the tools are shown
+  there; that difference is expected.
