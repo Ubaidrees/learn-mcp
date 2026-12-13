@@ -1,0 +1,1 @@
+{"$schema":"node_modules/wrangler/config-schema.json","compatibility_date":"2026-11-29","d1_databases":[{"binding":"AUTH_DB","database_id":"76782099-4dfa-4a48-9f84-61c3aafad6fb","database_name":"learn-mcp-step-05-auth"}],"main":"src/index.ts","name":"learn-mcp-step-05","vars":{"BETTER_AUTH_URL":"https://learn-mcp-step-05.ubaidrees.workers.dev"}}
