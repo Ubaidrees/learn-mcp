@@ -1,0 +1,11 @@
+# Local development values. Copy to .dev.vars and fill in.
+# Never commit .dev.vars.
+BETTER_AUTH_SECRET=replace-with-a-long-random-string
+BETTER_AUTH_URL=http://localhost:8787
+# Owner-role Neon connection string for the dev branch. The
+# migration and seed scripts use this; the deployed Worker never
+# sees it (Hyperdrive carries the connector role instead).
+DATABASE_URL=postgresql://owner:password@host/dbname?sslmode=require
+# Connector-role (stockroom_app) connection string for the same
+# branch. The data matrix script uses this.
+CONNECTOR_DATABASE_URL=postgresql://stockroom_app:password@host/dbname?sslmode=require

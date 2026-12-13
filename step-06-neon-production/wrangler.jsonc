@@ -1,0 +1,29 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"compatibility_date": "2026-11-29",
+	// The pg driver needs Node built-ins (net, crypto, events), so the
+	// Worker runs with nodejs_compat.
+	"compatibility_flags": ["nodejs_compat"],
+	"d1_databases": [
+		{
+			"binding": "AUTH_DB",
+			"database_id": "5baa2327-a5ff-48b8-a1a1-1168af4f5118",
+			"database_name": "learn-mcp-step-06-auth"
+		}
+	],
+	// Hyperdrive pools Postgres connections for this Worker. Caching is
+	// disabled on purpose: a cache that does not see the company
+	// setting (app.tenant_id) could hand one company another
+	// company's rows.
+	"hyperdrive": [
+		{
+			"binding": "HYPERDRIVE",
+			"id": "688fdb580ad64378bb319d22c53c8760"
+		}
+	],
+	"main": "src/index.ts",
+	"name": "learn-mcp-step-06",
+	"vars": {
+		"BETTER_AUTH_URL": "https://learn-mcp-step-06.ubaidrees.workers.dev"
+	}
+}
